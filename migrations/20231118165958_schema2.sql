@@ -18,6 +18,7 @@ CREATE TABLE
         id BIGSERIAL PRIMARY KEY,
         avatar text NOT NULL,
         name varchar(40) NOT NULL,
+        background text,
         created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
     );
 
